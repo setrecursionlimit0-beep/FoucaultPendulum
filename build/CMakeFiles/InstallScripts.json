@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/foucault-pendulum/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
